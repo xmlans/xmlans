@@ -30,11 +30,11 @@
 [![NTP Pool Score](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.ntppool.org%2Fscores%2F182.255.91.229%2Fjson%3Flimit%3D1&query=%24.history%5B0%5D.score&label=NTP+Pool+Score&suffix=%2F20&color=brightgreen&style=flat-square)](https://www.ntppool.org/scores/182.255.91.229) <br>
 [![npmjs](https://img.shields.io/badge/npmjs-xmlans-FF69B4?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~xmlans)
 [![npm Downloads](https://img.shields.io/npm-stat/dy/xmlans?style=flat-square&color=FF69B4&logo=npm&logoColor=white&label=Downloads)](https://www.npmjs.com/~xmlans) <br>
-[![ArchiveTeam](https://img.shields.io/badge/ArchiveTeam-StarDream-87CEFA?style=flat-square)](https://archivechampions.com/api/v1/users/StarDream)
-[![Archived Data](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json&query=%24.archived_data&label=Archived%20Data&color=87CEFA&style=flat-square)](https://archivechampions.com/api/v1/users/StarDream)
-[![Archived Items](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json&query=%24.items&label=Archived%20Items&color=87CEFA&style=flat-square)](https://archivechampions.com/api/v1/users/StarDream)
-[![Projects](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json&query=%24.projects&label=Projects&color=87CEFA&style=flat-square)](https://archivechampions.com/api/v1/users/StarDream)
-[![Global Rank](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json&query=%24.rank&label=Global%20Rank&prefix=%23&color=87CEFA&style=flat-square)](https://archivechampions.com/api/v1/users/StarDream)
+[![ArchiveTeam](https://img.shields.io/badge/ArchiveTeam-StarDream-87CEFA?style=flat-square)](https://archivechampions.com/u/StarDream)
+[![Archived Data](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json%3Fv%3D2&query=%24.archived_data&label=Archived%20Data&color=87CEFA&style=flat-square)](https://archivechampions.com/u/StarDream)
+[![Archived Items](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json%3Fv%3D2&query=%24.items&label=Archived%20Items&color=87CEFA&style=flat-square)](https://archivechampions.com/u/StarDream)
+[![Projects](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json%3Fv%3D2&query=%24.projects&label=Projects&color=87CEFA&style=flat-square)](https://archivechampions.com/u/StarDream)
+[![Global Rank](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json%3Fv%3D2&query=%24.rank&label=Global%20Rank&prefix=%23&color=87CEFA&style=flat-square)](https://archivechampions.com/u/StarDream)
 
 
 
