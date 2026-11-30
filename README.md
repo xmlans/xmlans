@@ -19,14 +19,22 @@
 [![Linux](https://img.shields.io/badge/-Linux-333333?style=flat-square&logo=linux&logoColor=white)](https://www.linuxfoundation.org/)
 <span > <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" /> <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3" />
 
-兴趣标签 My Collections&Interests <br>
+标签 My Collections <br>
 ![Anti-996](https://img.shields.io/badge/anti-996-black)
 ![LGBTQ+ Friendly](https://pride-badges.pony.workers.dev/static/v1?label=lgbtq%2B%20friendly&stripeWidth=6&stripeColors=E40303,FF8C00,FFED00,008026,24408E,732982)
 [![wakatime](https://wakatime.com/badge/user/5eb705e6-4ca8-4694-b16c-823364d7f9d1.svg)](https://wakatime.com/@5eb705e6-4ca8-4694-b16c-823364d7f9d1) 
 
-好玩的项目 <br>
- [AI角色卡提示词/AI Prompts](https://github.com/Star-Dream-AI/system-prompt) 不想有一个自己的AI女朋友嘛~ 支持自己部署也可以用我的在线酒馆哦~ <br>
- [Transgram-Desktop](https://github.com/xmlans/Transgram-Desktop) 一个第三方Telegram桌面客户端，使用了蓝粉白配色和新增一些小功能
+
+贡献 My Contributions <br>
+[![NTP Server](https://img.shields.io/badge/NTP%20Server-ntp.nyaqwq.com-FF69B4?style=flat-square)](https://www.ntppool.org/scores/182.255.91.229)
+[![NTP Pool Score](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.ntppool.org%2Fscores%2F182.255.91.229%2Fjson%3Flimit%3D1&query=%24.history%5B0%5D.score&label=NTP+Pool+Score&suffix=%2F20&color=brightgreen&style=flat-square)](https://www.ntppool.org/scores/182.255.91.229) <br>
+[![npmjs](https://img.shields.io/badge/npmjs-xmlans-FF69B4?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~xmlans)
+[![npm Downloads](https://img.shields.io/npm-stat/dy/xmlans?style=flat-square&color=FF69B4&logo=npm&logoColor=white&label=Downloads)](https://www.npmjs.com/~xmlans) <br>
+[![ArchiveTeam](https://img.shields.io/badge/ArchiveTeam-StarDream-87CEFA?style=flat-square)](https://archivechampions.com/api/v1/users/StarDream)
+[![Archived Data](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json&query=%24.archived_data&label=Archived%20Data&color=87CEFA&style=flat-square)](https://archivechampions.com/api/v1/users/StarDream)
+[![Archived Items](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json&query=%24.items&label=Archived%20Items&color=87CEFA&style=flat-square)](https://archivechampions.com/api/v1/users/StarDream)
+[![Projects](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json&query=%24.projects&label=Projects&color=87CEFA&style=flat-square)](https://archivechampions.com/api/v1/users/StarDream)
+[![Global Rank](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json&query=%24.rank&label=Global%20Rank&prefix=%23&color=87CEFA&style=flat-square)](https://archivechampions.com/api/v1/users/StarDream)
 
 
 
