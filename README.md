@@ -29,7 +29,8 @@
 [![NTP Server](https://img.shields.io/badge/NTP%20Server-ntp.nyaqwq.com-FF69B4?style=flat-square)](https://www.ntppool.org/scores/182.255.91.229)
 [![NTP Pool Score](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.ntppool.org%2Fscores%2F182.255.91.229%2Fjson%3Flimit%3D1&query=%24.history%5B0%5D.score&label=NTP+Pool+Score&suffix=%2F20&color=brightgreen&style=flat-square)](https://www.ntppool.org/scores/182.255.91.229) <br>
 [![npmjs](https://img.shields.io/badge/npmjs-xmlans-FF69B4?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~xmlans)
-[![npm Downloads](https://img.shields.io/npm-stat/dy/xmlans?style=flat-square&color=FF69B4&logo=npm&logoColor=white&label=Downloads)](https://www.npmjs.com/~xmlans) <br>
+[![npm Downloads](https://img.shields.io/npm-stat/dy/xmlans?style=flat-square&color=FF69B4&logo=npm&logoColor=white&label=Downloads)](https://www.npmjs.com/~xmlans)
+[![PyPI xmlans](https://img.shields.io/badge/PyPI-xmlans-3775A9?logo=pypi&logoColor=white)](https://pypi.org/user/xmlans/) <br>
 [![ArchiveTeam](https://img.shields.io/badge/ArchiveTeam-StarDream-87CEFA?style=flat-square)](https://archivechampions.com/u/StarDream)
 [![Archived Data](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json%3Fv%3D2&query=%24.archived_data&label=Archived%20Data&color=87CEFA&style=flat-square)](https://archivechampions.com/u/StarDream) <br>
 [![Arch Mirror](https://img.shields.io/badge/Arch_Mirror-mirror.xmyun.org%2Farchlinux-1793D1?logo=archlinux&logoColor=white)](https://mirror.xmyun.org/archlinux/) 
