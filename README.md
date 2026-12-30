@@ -31,10 +31,7 @@
 [![npmjs](https://img.shields.io/badge/npmjs-xmlans-FF69B4?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~xmlans)
 [![npm Downloads](https://img.shields.io/npm-stat/dy/xmlans?style=flat-square&color=FF69B4&logo=npm&logoColor=white&label=Downloads)](https://www.npmjs.com/~xmlans) <br>
 [![ArchiveTeam](https://img.shields.io/badge/ArchiveTeam-StarDream-87CEFA?style=flat-square)](https://archivechampions.com/u/StarDream)
-[![Archived Data](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json%3Fv%3D2&query=%24.archived_data&label=Archived%20Data&color=87CEFA&style=flat-square)](https://archivechampions.com/u/StarDream)
-[![Archived Items](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json%3Fv%3D2&query=%24.items&label=Archived%20Items&color=87CEFA&style=flat-square)](https://archivechampions.com/u/StarDream)
-[![Projects](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json%3Fv%3D2&query=%24.projects&label=Projects&color=87CEFA&style=flat-square)](https://archivechampions.com/u/StarDream)
-[![Global Rank](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json%3Fv%3D2&query=%24.rank&label=Global%20Rank&prefix=%23&color=87CEFA&style=flat-square)](https://archivechampions.com/u/StarDream) <br>
+[![Archived Data](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fxmlans%2Fxmlans%2Fmain%2Farchive-stats.json%3Fv%3D2&query=%24.archived_data&label=Archived%20Data&color=87CEFA&style=flat-square)](https://archivechampions.com/u/StarDream) <br>
 [![Arch Mirror](https://img.shields.io/badge/Arch_Mirror-mirror.xmyun.org%2Farchlinux-1793D1?logo=archlinux&logoColor=white)](https://mirror.xmyun.org/archlinux/) 
 [![Ubuntu ISO](https://img.shields.io/badge/Ubuntu_ISO-mirror.xmyun.org%2Fubuntu--releases-E95420?logo=ubuntu&logoColor=white)](https://mirror.xmyun.org/ubuntu-releases/) <br>
 [![Tor Operator](https://img.shields.io/badge/Tor_Operator-StarDream-7D4698?logo=torproject&logoColor=white)](https://metrics.1aeo.com/stardream.cv/)
